@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.internal.widget.ArrowActionSheetPanel android:orientation="vertical" android:id="@id/action_sheet_content_panel" android:background="@color/miuix_appcompat_transparent" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.smooth.SmoothFrameLayout2 android:id="@id/action_sheet_content" android:background="?ty" android:layout_width="match_parent" android:layout_height="wrap_content" android:radius="@dimen/cmb">
+        <LinearLayout android:orientation="vertical" android:id="@id/action_sheet_content_container" android:background="?ty" android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="@dimen/cma">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/cm9" android:textColor="?t4" android:ellipsize="end" android:gravity="center" android:id="@id/action_sheet_message" android:background="?ty" android:paddingTop="@dimen/cm0" android:paddingBottom="@dimen/clz" android:focusable="true" android:focusableInTouchMode="true" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="3" android:textDirection="locale" android:textAlignment="center" android:paddingStart="@dimen/cm_" android:paddingEnd="@dimen/cm_" />
+            <miuix.springback.view.SpringBackLayout android:id="@id/actionSheetSpringBack" android:layout_width="match_parent" android:layout_height="match_parent" app:apo="vertical" app:aps="@id/action_sheet_list_view">
+                <include layout="@layout/emj" />
+            </miuix.springback.view.SpringBackLayout>
+        </LinearLayout>
+    </miuix.smooth.SmoothFrameLayout2>
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/action_sheet_arrow_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" />
+</miuix.internal.widget.ArrowActionSheetPanel>

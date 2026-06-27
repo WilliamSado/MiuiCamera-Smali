@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="b84">24.0dp</dimen>
+    <dimen name="b85">80.0dp</dimen>
+    <dimen name="b86">64.0dp</dimen>
+    <dimen name="b87">8.0dp</dimen>
+    <dimen name="b88">8.0dp</dimen>
+    <dimen name="b8j">580.0dp</dimen>
+    <dimen name="bnz">320.0dp</dimen>
+    <dimen name="bo2">0.0dp</dimen>
+    <dimen name="bo4">2.0dp</dimen>
+    <dimen name="bo6">24.0dp</dimen>
+    <dimen name="bo7">576.0dp</dimen>
+    <dimen name="bo8">320.0dp</dimen>
+    <dimen name="boa">@dimen/bo_</dimen>
+    <dimen name="bod">160.0dp</dimen>
+    <dimen name="d2d">64.0dp</dimen>
+    <dimen name="d6c">64.0dp</dimen>
+</resources>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.appcompat.app.ButtonForegroundDrawable app:n5="@dimen/cnp" app:nj="@dimen/cn_" app:a62="0.12" app:agc="@color/miuix_appcompat_tint_color_dark" app:ajb="0.0" app:anj="0.14"
+  xmlns:app="http://schemas.android.com/apk/res-auto" />

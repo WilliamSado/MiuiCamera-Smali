@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.camera.ui.TextureVideoView android:layout_gravity="center" android:id="@id/video_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.android.camera.guide.Banner android:layout_gravity="center_horizontal" android:id="@id/banner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="yes" />
+    <RelativeLayout android:gravity="bottom" android:id="@id/hint_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/dtc" android:textColor="@color/white" android:gravity="center" android:id="@id/hint_text" android:layout_width="@dimen/c04" android:layout_height="wrap_content" android:text="@string/g_x" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/dtb" android:textColor="@color/white" android:id="@id/hint_skip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c03" android:text="@string/g_w" android:layout_below="@id/hint_text" android:layout_centerHorizontal="true" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/hint_anim" android:layout_width="@dimen/c02" android:layout_height="@dimen/bzy" android:layout_marginTop="@dimen/c01" android:scaleType="center" android:layout_below="@id/hint_skip" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</FrameLayout>

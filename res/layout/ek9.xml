@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.recyclerview.widget.RecyclerView android:id="@id/share_recyclerview" android:layout_width="match_parent" android:layout_height="@dimen/e1b" android:layout_marginHorizontal="@dimen/boo" app:a_b="parent" app:a_v="parent" app:a_z="parent" />
+    <com.xiaomi.microfilm.vlog.vv.page.PageIndicatorView android:id="@id/share_recyclerview_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" app:a_b="@id/share_recyclerview" app:a_v="@id/share_recyclerview" app:a_y="@id/share_recyclerview" />
+</androidx.constraintlayout.widget.ConstraintLayout>

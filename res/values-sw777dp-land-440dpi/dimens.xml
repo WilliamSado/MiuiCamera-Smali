@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bem">44.0dp</dimen>
+    <dimen name="ben">0.0dp</dimen>
+    <dimen name="bn4">360.0dp</dimen>
+    <dimen name="bpo">307.82812dp</dimen>
+    <dimen name="bpw">171.0dp</dimen>
+    <dimen name="d8a">4.0dp</dimen>
+    <dimen name="d8b">96.369995dp</dimen>
+    <dimen name="d8d">68.0dp</dimen>
+    <dimen name="d8f">118.0dp</dimen>
+    <dimen name="d93">141.88dp</dimen>
+    <dimen name="d9a">30.0dp</dimen>
+    <dimen name="d9u">1088.0dp</dimen>
+    <dimen name="d9y">71.0dp</dimen>
+    <dimen name="d_c">-4.0dp</dimen>
+    <dimen name="d_f">44.0dp</dimen>
+    <dimen name="d_o">141.88dp</dimen>
+    <dimen name="dq4">102.0dp</dimen>
+</resources>

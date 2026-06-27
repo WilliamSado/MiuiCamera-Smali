@@ -1,0 +1,105 @@
+.class public final La6/Q$q;
+.super LB5/a;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = La6/Q;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LB5/a;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public final a()Ljava/lang/Object;
+    .locals 5
+
+    invoke-static {}, LG3/f;->V()LG3/f;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, LG3/f;->B()I
+
+    move-result p0
+
+    const/4 v0, -0x1
+
+    if-ne p0, v0, :cond_0
+
+    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    goto :goto_1
+
+    :cond_0
+    invoke-static {}, LG3/f;->V()LG3/f;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, LG3/f;->Q(I)La6/e;
+
+    move-result-object v0
+
+    if-nez v0, :cond_1
+
+    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    goto :goto_1
+
+    :cond_1
+    const-class v1, Landroid/media/MediaRecorder;
+
+    const v2, 0x8004
+
+    invoke-virtual {v0, v2, v1}, La6/e;->c0(ILjava/lang/Class;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-static {}, La6/e;->e()I
+
+    move-result v1
+
+    new-instance v2, Landroid/util/Size;
+
+    const/16 v3, 0xf00
+
+    const/16 v4, 0x870
+
+    invoke-direct {v2, v3, v4}, Landroid/util/Size;-><init>(II)V
+
+    invoke-interface {v0, v2}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-static {p0, v1}, Landroid/media/CamcorderProfile;->hasProfile(II)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    const/4 p0, 0x0
+
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    :goto_1
+    return-object p0
+.end method

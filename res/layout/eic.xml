@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:focusable="false" android:layout_width="match_parent" android:layout_height="@dimen/ds2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.SlideSwitchButton android:id="@id/top_config_ratio_cv" android:layout_width="match_parent" android:layout_height="@dimen/ds1" android:layout_marginStart="@dimen/ds4" android:layout_marginEnd="@dimen/ds4" app:q_="@dimen/ds6" app:b1p="@dimen/ds7" />
+</LinearLayout>

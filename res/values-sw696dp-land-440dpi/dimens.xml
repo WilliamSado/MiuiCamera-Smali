@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bjd">138.72998dp</dimen>
+    <dimen name="bjl">318.97656dp</dimen>
+    <dimen name="bjm">111.099976dp</dimen>
+    <dimen name="bjq">241.5dp</dimen>
+    <dimen name="bju">277.9375dp</dimen>
+    <dimen name="bjy">111.099976dp</dimen>
+    <dimen name="bjz">166.29999dp</dimen>
+    <dimen name="buw">40.0dp</dimen>
+    <dimen name="ch8">58.22998dp</dimen>
+    <dimen name="d82">30.0dp</dimen>
+    <dimen name="d93">20.0dp</dimen>
+    <dimen name="d9a">53.359985dp</dimen>
+    <dimen name="d_o">20.0dp</dimen>
+    <dimen name="da0">355.0dp</dimen>
+</resources>

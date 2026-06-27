@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="58.0dp" style="@style/hgk"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@android:id/icon1" android:visibility="invisible" android:layout_width="@dimen/b8v" android:layout_height="48.0dp" android:scaleType="centerInside" android:layout_alignParentTop="true" android:layout_alignParentBottom="true" style="@style/hgl" />
+    <ImageView android:id="@id/edit_query" android:background="?aqm" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:scaleType="centerInside" android:layout_alignParentTop="true" android:layout_alignParentBottom="true" style="@style/hgn" />
+    <ImageView android:id="@android:id/icon2" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:scaleType="centerInside" android:layout_alignParentTop="true" android:layout_alignParentBottom="true" android:layout_alignWithParentIfMissing="true" style="@style/hgm" />
+    <TextView android:textAppearance="?b06" android:gravity="top" android:id="@android:id/text2" android:paddingBottom="4.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="29.0dp" android:singleLine="true" android:layout_alignParentBottom="true" android:layout_alignWithParentIfMissing="true" style="?android:dropDownItemStyle" />
+    <TextView android:textAppearance="?b07" android:id="@android:id/text1" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_above="@android:id/text2" android:layout_centerVertical="true" style="?android:dropDownItemStyle" />
+</RelativeLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bem">0.0dp</dimen>
+    <dimen name="ben">0.0dp</dimen>
+    <dimen name="bmz">6.0dp</dimen>
+    <dimen name="bn4">419.0dp</dimen>
+    <dimen name="d8d">79.0dp</dimen>
+    <dimen name="d8f">137.0dp</dimen>
+    <dimen name="d9a">35.0dp</dimen>
+    <dimen name="d9u">1378.0dp</dimen>
+    <dimen name="d9y">83.0dp</dimen>
+</resources>

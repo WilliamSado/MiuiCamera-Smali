@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="b_e">40.0dp</dimen>
+    <dimen name="beo">228.5dp</dimen>
+    <dimen name="ch9">17.169983dp</dimen>
+    <dimen name="cha">17.169983dp</dimen>
+    <dimen name="cz4">102.0dp</dimen>
+    <dimen name="d7n">149.573dp</dimen>
+    <dimen name="d91">30.299988dp</dimen>
+    <dimen name="d9l">55.559998dp</dimen>
+    <dimen name="d_l">68.69dp</dimen>
+    <dimen name="d_m">98.98999dp</dimen>
+    <dimen name="dbp">23.919983dp</dimen>
+</resources>

@@ -1,0 +1,31 @@
+.class public final Log/u;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:LKe/P0;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LKe/P0;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, LKe/P0;
+
+    const-string v1, "ResolutionAnchorProvider"
+
+    const/4 v2, 0x1
+
+    invoke-direct {v0, v1, v2}, LKe/P0;-><init>(Ljava/lang/Object;I)V
+
+    sput-object v0, Log/u;->a:LKe/P0;
+
+    return-void
+.end method

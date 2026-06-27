@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="b9i">15.0sp</dimen>
+    <dimen name="baa">1.5999756dp</dimen>
+    <dimen name="bcy">112.28598dp</dimen>
+    <dimen name="bcz">68.94699dp</dimen>
+    <dimen name="bda">2.8569946dp</dimen>
+    <dimen name="biy">12.856995dp</dimen>
+    <dimen name="biz">10.28598dp</dimen>
+    <dimen name="bus">45.679993dp</dimen>
+    <dimen name="c18">60.179993dp</dimen>
+    <dimen name="ddk">135.0dp</dimen>
+    <dimen name="dwa">25.139984dp</dimen>
+    <dimen name="e5c">14.47998dp</dimen>
+    <dimen name="e5e">15.0dp</dimen>
+    <dimen name="e5z">3.8099976dp</dimen>
+</resources>

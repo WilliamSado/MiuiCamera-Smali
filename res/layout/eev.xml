@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="0.0dp" app:nu="@color/transparent" app:nx="@dimen/cnx">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="@dimen/duv" android:layout_height="wrap_content" android:contentDescription="@string/g8i">
+            <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/track_focus_intro_main" android:adjustViewBounds="true" />
+            <LinearLayout android:orientation="vertical" android:background="@color/newbie_track_focus_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="18.0sp" android:textColor="@color/newbie_track_focus_title" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="@dimen/c1y" android:layout_height="wrap_content" android:layout_marginTop="@dimen/duu" android:text="@string/gib" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/newbie_track_focus_context" android:layout_gravity="start" android:layout_width="@dimen/c1y" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dut" android:text="@string/gi_" android:layout_marginStart="@dimen/dur" android:layout_marginEnd="@dimen/dur" />
+                <Button android:textSize="15.0sp" android:textColor="@color/newbie_track_focus_button_text" android:layout_gravity="center_horizontal" android:id="@id/btn_goto_setting" android:background="@drawable/shape_round_corner_track_hint" android:layout_width="@dimen/dup" android:layout_height="@dimen/dun" android:layout_marginTop="@dimen/duo" android:layout_marginBottom="@dimen/dus" android:text="@string/gia" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    <ImageButton android:layout_gravity="center_horizontal" android:id="@id/btn_cancel" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/duq" android:src="@drawable/ic_vector_dialog_cancel" android:contentDescription="@string/g8h" />
+</LinearLayout>
